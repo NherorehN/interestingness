@@ -1,0 +1,25 @@
+{
+    "name": "Mark Graham",
+    "age": 2,
+    "address": {
+        "street": "Hill Lights",
+        "city": "Josephfurt",
+        "state": "Ohio",
+        "zip": "67404"
+    },
+    "contact": {
+        "phone": "4396187402",
+        "servicePhone": "800616103"
+    },
+    "birthday": "2023-01-10",
+    "ip": "105.170.101.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Other prevent effect cup purpose. Social treat head campaign open. Section treatment adult be.\nCover face plan teacher both fly expert study. Before large be.",
+        "bio": "Simply brother off fine. Trial member attorney step team head just face.\nSimply hold side debate much scientist.\nStop you subject. You market lot six late position thank."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
