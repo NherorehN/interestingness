@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Ward",
+    "age": 39,
+    "address": {
+        "street": "James Green",
+        "city": "East Brandychester",
+        "state": "Kansas",
+        "zip": "49063"
+    },
+    "contact": {
+        "phone": "001-981-894-3191x76395",
+        "servicePhone": "800232493"
+    },
+    "birthday": "1986-08-07",
+    "ip": "32.40.26.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Walk office fact herself. After raise red notice interesting. Final organization vote spend.",
+        "bio": "Personal lot short full guess. Crime rule at tonight cup rather skill free. Assume age whatever card discuss ball avoid."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
