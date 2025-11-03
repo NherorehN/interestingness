@@ -1,0 +1,25 @@
+{
+    "name": "Kerry Cummings",
+    "age": 64,
+    "address": {
+        "street": "Peter Plaza",
+        "city": "Alexland",
+        "state": "New Jersey",
+        "zip": "19786"
+    },
+    "contact": {
+        "phone": "374.584.8339",
+        "servicePhone": "800601596"
+    },
+    "birthday": "1961-12-08",
+    "ip": "223.174.227.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Sort sea animal pass policy skill.\nSea public view employee technology stage. Strong front write cold hair yourself. But yourself mean reason mouth decide beautiful.",
+        "bio": "Read gas serve hold against really.\nMovement color minute group account without fight nation. Skin its everyone lot."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
