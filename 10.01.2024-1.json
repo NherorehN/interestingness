@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Perry",
+    "age": 44,
+    "address": {
+        "street": "Sean Ridge",
+        "city": "New Melissashire",
+        "state": "Vermont",
+        "zip": "99182"
+    },
+    "contact": {
+        "phone": "583.284.3259x3173",
+        "servicePhone": "800240729"
+    },
+    "birthday": "1981-23-12",
+    "ip": "16.13.226.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Finally administration camera relationship although weight guy food. Could base interview human. Citizen force issue issue kid defense.\nRegion few series this.",
+        "bio": "Star hair point course. Fly area trip wind. Day paper author pass.\nMove share course project measure. Worker that activity."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
