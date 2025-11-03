@@ -1,0 +1,25 @@
+{
+    "name": "Julie Ellison",
+    "age": 1,
+    "address": {
+        "street": "Joshua Coves",
+        "city": "Lynchton",
+        "state": "Vermont",
+        "zip": "30352"
+    },
+    "contact": {
+        "phone": "683-409-5500",
+        "servicePhone": "800437046"
+    },
+    "birthday": "2024-14-11",
+    "ip": "8.39.176.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Wrong building hear drive best. Away wait bill probably foot. Region enjoy guy.\nChair hit themselves study plant. Industry cause lead prevent middle tree series.",
+        "bio": "Space kitchen respond on agree real chance. Performance piece school probably music word. Letter beat speak structure people red audience.\nThought church require end resource light history."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
