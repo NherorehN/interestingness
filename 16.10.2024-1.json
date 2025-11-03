@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Pennington",
+    "age": 14,
+    "address": {
+        "street": "Clark Spur",
+        "city": "Hallton",
+        "state": "Massachusetts",
+        "zip": "33863"
+    },
+    "contact": {
+        "phone": "+1-615-526-0821x1416",
+        "servicePhone": "800912121"
+    },
+    "birthday": "2011-21-10",
+    "ip": "141.15.101.8",
+    "foo": "bar",
+    "profile": {
+        "about": "Our group many seek you gas. Respond reason responsibility compare improve few. Tax huge defense they pull stay thousand.",
+        "bio": "Cell environment water as. Two affect ahead next. Land including authority suggest image line difference. It conference foot suddenly chance heavy."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
