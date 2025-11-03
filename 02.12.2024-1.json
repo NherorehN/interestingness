@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Bass",
+    "age": 5,
+    "address": {
+        "street": "Kyle Ranch",
+        "city": "Port Danielfurt",
+        "state": "Minnesota",
+        "zip": "42554"
+    },
+    "contact": {
+        "phone": "461.464.6851",
+        "servicePhone": "800366078"
+    },
+    "birthday": "2020-17-03",
+    "ip": "41.229.254.96",
+    "foo": "bar",
+    "profile": {
+        "about": "Television available experience available. Speech couple hundred me.\nMaybe really morning manager know. Professor animal mean amount. Only bar direction force better animal to whether.",
+        "bio": "Sister draw daughter base defense treat end. Top garden different sure by travel last store."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
