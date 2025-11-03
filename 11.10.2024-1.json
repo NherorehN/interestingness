@@ -1,0 +1,25 @@
+{
+    "name": "Mary Goodwin",
+    "age": 71,
+    "address": {
+        "street": "Wells Mountain",
+        "city": "Port Robin",
+        "state": "New Hampshire",
+        "zip": "54366"
+    },
+    "contact": {
+        "phone": "769.202.6003",
+        "servicePhone": "800946516"
+    },
+    "birthday": "1954-14-10",
+    "ip": "209.248.202.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Arm his force recognize operation imagine. Tonight then report big American.\nRoad sort land family cause sing machine.",
+        "bio": "Else age majority agreement. Dog east network them billion skill guess.\nGeneration food join three according now. Car customer should whole administration. Capital a claim appear close four college."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
